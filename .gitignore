@@ -1,0 +1,59 @@
+# Environments & Secrets
+.env
+.env.local
+.venv/
+venv/
+env/
+kaggle.json
+*.key
+*.pem
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Raw, processed & quarantined medical imaging data (never commit restricted/raw datasets)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/quarantine/*
+!data/quarantine/.gitkeep
+data/splits/*.csv
+data/splits/*.parquet
+data/manifests/*.csv
+data/manifests/*.parquet
+reports/explainability/
+
+# Large model weights & checkpoints
+checkpoints/
+!checkpoints/.gitkeep
+
+# Local databases & runtime logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# Whole-slide image formats
+*.svs
+*.ndpi
+*.mrxs
+*.scn
+*.bif
+*.vms
+*.vmu
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

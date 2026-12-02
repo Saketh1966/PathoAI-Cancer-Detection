@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathoai-cancer-detection"
+version = "0.1.0"
+description = "Explainable, multi-cancer computational pathology research platform featuring automated dataset acquisition, deep learning, leakage-aware validation, and digital pathology analysis."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Saketh1966" }]
+keywords = [
+    "computational-pathology",
+    "digital-pathology",
+    "cancer-detection",
+    "explainable-ai",
+    "histopathology",
+    "cytology",
+    "pytorch",
+    "fastapi",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"

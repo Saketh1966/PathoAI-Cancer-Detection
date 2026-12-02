@@ -1,0 +1,180 @@
+# Hierarchical 4-level medical pathology label taxonomy
+# Level 1: Imaging Modality
+# Level 2: Organ
+# Level 3: Research Classification (never auto-maps atypical/suspicious -> malignant)
+# Level 4: Dataset-specific Cancer Subtype / Reporting Category
+
+modalities:
+  - cytology
+  - histopathology
+  - unsupported_modality
+
+organs:
+  - breast
+  - cervix
+  - lung
+  - colon
+  - prostate
+  - skin
+  - oral
+  - gastric
+  - liver
+  - thyroid
+  - blood
+  - other
+
+research_classes:
+  - normal
+  - benign
+  - atypical
+  - suspicious
+  - malignant
+  - insufficient
+  - indeterminate
+
+# Documented mappings from source labels -> Level 3 & Level 4
+label_mappings:
+  # Breast FNAC Yokohama C1-C5 (Zenodo 20763900)
+  yokohama_fnac:
+    C1:
+      research_class: insufficient
+      subtype: C1_Insufficient_Inadequate
+      yokohama_category: C1
+    C2:
+      research_class: benign
+      subtype: C2_Benign
+      yokohama_category: C2
+    C3:
+      research_class: atypical
+      subtype: C3_Atypical
+      yokohama_category: C3
+    C4:
+      research_class: suspicious
+      subtype: C4_Suspicious_for_Malignancy
+      yokohama_category: C4
+    C5:
+      research_class: malignant
+      subtype: C5_Malignant
+      yokohama_category: C5
+
+  # Zenodo 7890874 Cytological & Histological Breast Cancer
+  zenodo_7890874_cytology:
+    "001_cystic_mastopathy_x40":
+      research_class: benign
+      subtype: cystic_mastopathy
+    "002_non-proliferative_fibrous_mastopathy_x40":
+      research_class: benign
+      subtype: non_proliferative_fibrous_mastopathy
+    "003_non-proliferative_mastopathy_x40":
+      research_class: benign
+      subtype: non_proliferative_mastopathy
+    "004_melanoma_x40":
+      research_class: malignant
+      subtype: melanoma_metastatic_breast_cytology
+    mastopathy:
+      research_class: benign
+      subtype: mastopathy
+    melanoma:
+      research_class: malignant
+      subtype: melanoma
+    benign:
+      research_class: benign
+      subtype: breast_fnac_benign
+    malignant:
+      research_class: malignant
+      subtype: breast_fnac_malignant
+    carcinoma:
+      research_class: malignant
+      subtype: breast_carcinoma
+    fibroadenoma:
+      research_class: benign
+      subtype: fibroadenoma
+    adenosis:
+      research_class: benign
+      subtype: adenosis
+    normal:
+      research_class: normal
+      subtype: normal_breast_cytology
+
+  zenodo_7890874_histology:
+    benign:
+      research_class: benign
+      subtype: breast_histology_benign
+    malignant:
+      research_class: malignant
+      subtype: breast_histology_malignant
+    carcinoma:
+      research_class: malignant
+      subtype: invasive_breast_carcinoma
+    ductal_carcinoma:
+      research_class: malignant
+      subtype: invasive_ductal_carcinoma
+    lobular_carcinoma:
+      research_class: malignant
+      subtype: invasive_lobular_carcinoma
+    fibroadenoma:
+      research_class: benign
+      subtype: fibroadenoma
+
+  # BreaKHis histopathology subtypes
+  breakhis:
+    adenosis:
+      research_class: benign
+      subtype: adenosis
+    fibroadenoma:
+      research_class: benign
+      subtype: fibroadenoma
+    phyllodes_tumor:
+      research_class: benign
+      subtype: phyllodes_tumor
+    tubular_adenoma:
+      research_class: benign
+      subtype: tubular_adenoma
+    ductal_carcinoma:
+      research_class: malignant
+      subtype: ductal_carcinoma
+    lobular_carcinoma:
+      research_class: malignant
+      subtype: lobular_carcinoma
+    mucinous_carcinoma:
+      research_class: malignant
+      subtype: mucinous_carcinoma
+    papillary_carcinoma:
+      research_class: malignant
+      subtype: papillary_carcinoma
+
+  # LC25000 Lung & Colon Histopathology
+  lc25000:
+    lung_n:
+      research_class: normal
+      subtype: lung_benign_tissue
+    lung_aca:
+      research_class: malignant
+      subtype: lung_adenocarcinoma
+    lung_scc:
+      research_class: malignant
+      subtype: lung_squamous_cell_carcinoma
+    colon_n:
+      research_class: normal
+      subtype: colon_benign_tissue
+    colon_aca:
+      research_class: malignant
+      subtype: colon_adenocarcinoma
+
+  # SIPaKMeD Cervical Cytology
+  sipakmed:
+    im_Superficial-Intermediate:
+      research_class: normal
+      subtype: superficial_intermediate_cells
+    im_Parabasal:
+      research_class: normal
+      subtype: parabasal_cells
+    im_Metaplastic:
+      research_class: benign
+      subtype: benign_metaplastic_cells
+    im_Koilocytotic:
+      research_class: atypical
+      subtype: koilocytotic_cells
+    im_Dyskeratotic:
+      research_class: suspicious
+      subtype: dyskeratotic_cells

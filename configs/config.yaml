@@ -1,0 +1,83 @@
+project:
+  name: PathoAI-Cancer-Detection
+  version: 0.1.0
+  mode: research_prototype
+  disclaimer: >
+    Experimental medical AI research and clinical decision-support prototype only.
+    Not approved for clinical diagnosis or patient treatment decisions.
+
+acquisition:
+  storage_budget_gb: 5.0
+  max_auto_file_gb: 1.5
+  chunk_size_bytes: 262144
+  max_retries: 4
+  backoff_base_seconds: 2.0
+  request_timeout_seconds: 60
+  verify_checksums: true
+  allow_resume: true
+
+cleaning:
+  min_width: 64
+  min_height: 64
+  max_aspect_ratio: 6.0
+  blur_laplacian_threshold: 18.0
+  min_brightness: 15.0
+  max_brightness: 248.0
+  min_contrast_std: 8.0
+  min_tissue_fraction: 0.08
+  phash_hamming_threshold: 4
+  quarantine_on_failure: true
+
+preprocessing:
+  image_size: 224
+  aspect_preserving_pad: true
+  pad_fill_rgb: [245, 245, 245]
+  stain_normalization:
+    cytology: none
+    histopathology: reinhard
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  augmentation:
+    horizontal_flip_p: 0.5
+    vertical_flip_p: 0.5
+    rotation_degrees: 15
+    brightness_jitter: 0.10
+    contrast_jitter: 0.10
+
+splitting:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  require_group_isolation: true
+
+training:
+  seed: 42
+  epochs: 12
+  early_stopping_patience: 4
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  loss: focal_weighted
+  focal_gamma: 2.0
+  mixed_precision: auto
+  num_workers: 0
+  models_to_compare:
+    - baseline_cnn
+    - resnet50
+    - efficientnet_b0
+    - densenet121
+    - convnext_tiny
+    - vit_tiny_patch16_224
+    - swin_tiny_patch4_window7_224
+
+evaluation:
+  bootstrap_iterations: 300
+  ece_bins: 10
+  ood_energy_percentile: 95.0
+  entropy_uncertainty_threshold: 0.65
+
+backend:
+  host: 127.0.0.1
+  port: 8000
+  db_url: sqlite:///./data/pathoai.db
+  max_upload_mb: 25

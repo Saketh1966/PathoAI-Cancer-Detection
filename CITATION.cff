@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "PathoAI-Cancer-Detection"
+message: "If you use this software in computational pathology research, please cite it using the metadata below."
+type: software
+authors:
+  - alias: "Saketh1966"
+repository-code: "https://github.com/Saketh1966/PathoAI-Cancer-Detection"
+license: MIT
+keywords:
+  - computational-pathology
+  - digital-pathology
+  - cancer-detection
+  - explainable-ai
+  - pytorch
