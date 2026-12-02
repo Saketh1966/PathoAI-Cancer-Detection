@@ -1,0 +1,860 @@
+[
+  {
+    "cohort": "breast_cytology",
+    "architecture": "baseline_cnn",
+    "device": "cpu",
+    "train_samples": 45,
+    "val_samples": 14,
+    "classes": [
+      "benign",
+      "malignant"
+    ],
+    "best_val_score": 0.464,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\breast_cytology\\baseline_cnn_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.0856,
+        "val_loss": 0.1188,
+        "val_macro_f1": 0.44,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0392,
+        "val_loss": 0.1203,
+        "val_macro_f1": 0.44,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0389,
+        "val_loss": 0.1261,
+        "val_macro_f1": 0.44,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0374,
+        "val_loss": 0.1369,
+        "val_macro_f1": 0.44,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0194,
+        "val_loss": 0.1399,
+        "val_macro_f1": 0.44,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0251,
+        "val_loss": 0.1286,
+        "val_macro_f1": 0.44,
+        "val_balanced_acc": 0.5
+      }
+    ]
+  },
+  {
+    "cohort": "breast_cytology",
+    "architecture": "efficientnet_b0",
+    "device": "cpu",
+    "train_samples": 45,
+    "val_samples": 14,
+    "classes": [
+      "benign",
+      "malignant"
+    ],
+    "best_val_score": 0.9247,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\breast_cytology\\efficientnet_b0_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1815,
+        "val_loss": 1.0027,
+        "val_macro_f1": 0.4286,
+        "val_balanced_acc": 0.6364
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4132,
+        "val_loss": 0.2978,
+        "val_macro_f1": 0.7544,
+        "val_balanced_acc": 0.8636
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.189,
+        "val_loss": 0.1612,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0329,
+        "val_loss": 0.0468,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.2026,
+        "val_loss": 0.0498,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.1524,
+        "val_loss": 0.0151,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      }
+    ]
+  },
+  {
+    "cohort": "breast_cytology",
+    "architecture": "densenet121",
+    "device": "cpu",
+    "train_samples": 45,
+    "val_samples": 14,
+    "classes": [
+      "benign",
+      "malignant"
+    ],
+    "best_val_score": 1.0,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\breast_cytology\\densenet121_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1512,
+        "val_loss": 0.1205,
+        "val_macro_f1": 0.7083,
+        "val_balanced_acc": 0.6667
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0327,
+        "val_loss": 0.0708,
+        "val_macro_f1": 0.7879,
+        "val_balanced_acc": 0.7879
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0072,
+        "val_loss": 0.0487,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0118,
+        "val_loss": 0.0291,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0017,
+        "val_loss": 0.0191,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0032,
+        "val_loss": 0.0123,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      }
+    ]
+  },
+  {
+    "cohort": "breast_cytology",
+    "architecture": "resnet50",
+    "device": "cpu",
+    "train_samples": 45,
+    "val_samples": 14,
+    "classes": [
+      "benign",
+      "malignant"
+    ],
+    "best_val_score": 0.3059,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\breast_cytology\\resnet50_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1097,
+        "val_loss": 0.0976,
+        "val_macro_f1": 0.1765,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0919,
+        "val_loss": 0.0906,
+        "val_macro_f1": 0.1765,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.072,
+        "val_loss": 0.0858,
+        "val_macro_f1": 0.1765,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0602,
+        "val_loss": 0.075,
+        "val_macro_f1": 0.1765,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0563,
+        "val_loss": 0.066,
+        "val_macro_f1": 0.1765,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0598,
+        "val_loss": 0.0617,
+        "val_macro_f1": 0.1765,
+        "val_balanced_acc": 0.5
+      }
+    ]
+  },
+  {
+    "cohort": "breast_cytology",
+    "architecture": "vit_tiny_patch16_224",
+    "device": "cpu",
+    "train_samples": 45,
+    "val_samples": 14,
+    "classes": [
+      "benign",
+      "malignant"
+    ],
+    "best_val_score": 0.9247,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\breast_cytology\\vit_tiny_patch16_224_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.4974,
+        "val_loss": 0.0287,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.004,
+        "val_loss": 0.1026,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.074,
+        "val_loss": 0.2637,
+        "val_macro_f1": 0.7083,
+        "val_balanced_acc": 0.6667
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.2502,
+        "val_loss": 0.0323,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0023,
+        "val_loss": 0.0756,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.007,
+        "val_loss": 0.0607,
+        "val_macro_f1": 0.9048,
+        "val_balanced_acc": 0.9545
+      }
+    ]
+  },
+  {
+    "cohort": "cervix_cytology",
+    "architecture": "baseline_cnn",
+    "device": "cpu",
+    "train_samples": 180,
+    "val_samples": 59,
+    "classes": [
+      "atypical",
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "best_val_score": 0.8369,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\cervix_cytology\\baseline_cnn_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.4951,
+        "val_loss": 0.6273,
+        "val_macro_f1": 0.6259,
+        "val_balanced_acc": 0.6913
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2634,
+        "val_loss": 0.2733,
+        "val_macro_f1": 0.7413,
+        "val_balanced_acc": 0.821
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2269,
+        "val_loss": 0.1601,
+        "val_macro_f1": 0.7792,
+        "val_balanced_acc": 0.8314
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1521,
+        "val_loss": 0.1026,
+        "val_macro_f1": 0.8185,
+        "val_balanced_acc": 0.8646
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1599,
+        "val_loss": 0.0935,
+        "val_macro_f1": 0.8185,
+        "val_balanced_acc": 0.8646
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.1819,
+        "val_loss": 0.0922,
+        "val_macro_f1": 0.8185,
+        "val_balanced_acc": 0.8646
+      }
+    ]
+  },
+  {
+    "cohort": "cervix_cytology",
+    "architecture": "efficientnet_b0",
+    "device": "cpu",
+    "train_samples": 180,
+    "val_samples": 59,
+    "classes": [
+      "atypical",
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "best_val_score": 0.8988,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\cervix_cytology\\efficientnet_b0_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.0626,
+        "val_loss": 1.1574,
+        "val_macro_f1": 0.7194,
+        "val_balanced_acc": 0.7377
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6241,
+        "val_loss": 0.314,
+        "val_macro_f1": 0.8539,
+        "val_balanced_acc": 0.8646
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.1627,
+        "val_loss": 0.2329,
+        "val_macro_f1": 0.8453,
+        "val_balanced_acc": 0.8523
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1387,
+        "val_loss": 0.3855,
+        "val_macro_f1": 0.815,
+        "val_balanced_acc": 0.8229
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1964,
+        "val_loss": 0.2773,
+        "val_macro_f1": 0.9008,
+        "val_balanced_acc": 0.8958
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0589,
+        "val_loss": 0.2828,
+        "val_macro_f1": 0.9008,
+        "val_balanced_acc": 0.8958
+      }
+    ]
+  },
+  {
+    "cohort": "cervix_cytology",
+    "architecture": "densenet121",
+    "device": "cpu",
+    "train_samples": 180,
+    "val_samples": 59,
+    "classes": [
+      "atypical",
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "best_val_score": 0.9474,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\cervix_cytology\\densenet121_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5212,
+        "val_loss": 0.371,
+        "val_macro_f1": 0.6757,
+        "val_balanced_acc": 0.6979
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.189,
+        "val_loss": 0.1257,
+        "val_macro_f1": 0.8554,
+        "val_balanced_acc": 0.875
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0928,
+        "val_loss": 0.0432,
+        "val_macro_f1": 0.9398,
+        "val_balanced_acc": 0.9479
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0313,
+        "val_loss": 0.0574,
+        "val_macro_f1": 0.891,
+        "val_balanced_acc": 0.8835
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0365,
+        "val_loss": 0.0453,
+        "val_macro_f1": 0.9455,
+        "val_balanced_acc": 0.9375
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.041,
+        "val_loss": 0.0466,
+        "val_macro_f1": 0.947,
+        "val_balanced_acc": 0.9479
+      }
+    ]
+  },
+  {
+    "cohort": "cervix_cytology",
+    "architecture": "resnet50",
+    "device": "cpu",
+    "train_samples": 180,
+    "val_samples": 59,
+    "classes": [
+      "atypical",
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "best_val_score": 0.7293,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\cervix_cytology\\resnet50_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6864,
+        "val_loss": 0.6536,
+        "val_macro_f1": 0.3013,
+        "val_balanced_acc": 0.4375
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6196,
+        "val_loss": 0.5797,
+        "val_macro_f1": 0.4002,
+        "val_balanced_acc": 0.5312
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.545,
+        "val_loss": 0.5022,
+        "val_macro_f1": 0.56,
+        "val_balanced_acc": 0.7064
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4717,
+        "val_loss": 0.4131,
+        "val_macro_f1": 0.6135,
+        "val_balanced_acc": 0.7273
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.4046,
+        "val_loss": 0.3791,
+        "val_macro_f1": 0.6877,
+        "val_balanced_acc": 0.7917
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.368,
+        "val_loss": 0.361,
+        "val_macro_f1": 0.6911,
+        "val_balanced_acc": 0.7812
+      }
+    ]
+  },
+  {
+    "cohort": "cervix_cytology",
+    "architecture": "vit_tiny_patch16_224",
+    "device": "cpu",
+    "train_samples": 180,
+    "val_samples": 59,
+    "classes": [
+      "atypical",
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "best_val_score": 0.8645,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\cervix_cytology\\vit_tiny_patch16_224_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.89,
+        "val_loss": 0.9768,
+        "val_macro_f1": 0.4509,
+        "val_balanced_acc": 0.5417
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4538,
+        "val_loss": 0.3838,
+        "val_macro_f1": 0.5874,
+        "val_balanced_acc": 0.6449
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.1881,
+        "val_loss": 0.2566,
+        "val_macro_f1": 0.6575,
+        "val_balanced_acc": 0.7178
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1876,
+        "val_loss": 0.1744,
+        "val_macro_f1": 0.6974,
+        "val_balanced_acc": 0.7812
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0941,
+        "val_loss": 0.1457,
+        "val_macro_f1": 0.8242,
+        "val_balanced_acc": 0.8229
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0364,
+        "val_loss": 0.0683,
+        "val_macro_f1": 0.8644,
+        "val_balanced_acc": 0.8646
+      }
+    ]
+  },
+  {
+    "cohort": "lung_histopathology",
+    "architecture": "baseline_cnn",
+    "device": "cpu",
+    "train_samples": 72,
+    "val_samples": 24,
+    "classes": [
+      "malignant",
+      "normal"
+    ],
+    "best_val_score": 0.5414,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\lung_histopathology\\baseline_cnn_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1351,
+        "val_loss": 0.1436,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0924,
+        "val_loss": 0.1382,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0666,
+        "val_loss": 0.1561,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0457,
+        "val_loss": 0.1425,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0351,
+        "val_loss": 0.109,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.035,
+        "val_loss": 0.0846,
+        "val_macro_f1": 0.4857,
+        "val_balanced_acc": 0.625
+      }
+    ]
+  },
+  {
+    "cohort": "lung_histopathology",
+    "architecture": "efficientnet_b0",
+    "device": "cpu",
+    "train_samples": 72,
+    "val_samples": 24,
+    "classes": [
+      "malignant",
+      "normal"
+    ],
+    "best_val_score": 1.0,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\lung_histopathology\\efficientnet_b0_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.743,
+        "val_loss": 2.3105,
+        "val_macro_f1": 0.5344,
+        "val_balanced_acc": 0.6562
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.1547,
+        "val_loss": 0.6526,
+        "val_macro_f1": 0.7884,
+        "val_balanced_acc": 0.8438
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2745,
+        "val_loss": 0.2272,
+        "val_macro_f1": 0.9545,
+        "val_balanced_acc": 0.9688
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1867,
+        "val_loss": 0.1409,
+        "val_macro_f1": 0.9545,
+        "val_balanced_acc": 0.9688
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0804,
+        "val_loss": 0.0006,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0769,
+        "val_loss": 0.0,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      }
+    ]
+  },
+  {
+    "cohort": "lung_histopathology",
+    "architecture": "densenet121",
+    "device": "cpu",
+    "train_samples": 72,
+    "val_samples": 24,
+    "classes": [
+      "malignant",
+      "normal"
+    ],
+    "best_val_score": 1.0,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\lung_histopathology\\densenet121_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1388,
+        "val_loss": 0.0572,
+        "val_macro_f1": 0.8286,
+        "val_balanced_acc": 0.875
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0346,
+        "val_loss": 0.0207,
+        "val_macro_f1": 0.9111,
+        "val_balanced_acc": 0.9375
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0144,
+        "val_loss": 0.0108,
+        "val_macro_f1": 0.9545,
+        "val_balanced_acc": 0.9688
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0215,
+        "val_loss": 0.0064,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0054,
+        "val_loss": 0.004,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0161,
+        "val_loss": 0.0031,
+        "val_macro_f1": 1.0,
+        "val_balanced_acc": 1.0
+      }
+    ]
+  },
+  {
+    "cohort": "lung_histopathology",
+    "architecture": "resnet50",
+    "device": "cpu",
+    "train_samples": 72,
+    "val_samples": 24,
+    "classes": [
+      "malignant",
+      "normal"
+    ],
+    "best_val_score": 0.6233,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\lung_histopathology\\resnet50_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.1422,
+        "val_loss": 0.1301,
+        "val_macro_f1": 0.5804,
+        "val_balanced_acc": 0.6875
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.1091,
+        "val_loss": 0.1092,
+        "val_macro_f1": 0.4338,
+        "val_balanced_acc": 0.5938
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0958,
+        "val_loss": 0.0978,
+        "val_macro_f1": 0.4338,
+        "val_balanced_acc": 0.5938
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0795,
+        "val_loss": 0.0871,
+        "val_macro_f1": 0.5344,
+        "val_balanced_acc": 0.6562
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0719,
+        "val_loss": 0.0806,
+        "val_macro_f1": 0.5344,
+        "val_balanced_acc": 0.6562
+      }
+    ]
+  },
+  {
+    "cohort": "lung_histopathology",
+    "architecture": "vit_tiny_patch16_224",
+    "device": "cpu",
+    "train_samples": 72,
+    "val_samples": 24,
+    "classes": [
+      "malignant",
+      "normal"
+    ],
+    "best_val_score": 0.6226,
+    "checkpoint_path": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\checkpoints\\lung_histopathology\\vit_tiny_patch16_224_best.pt",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9091,
+        "val_loss": 1.2713,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.8576,
+        "val_loss": 0.1412,
+        "val_macro_f1": 0.6211,
+        "val_balanced_acc": 0.625
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3511,
+        "val_loss": 0.1173,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.215,
+        "val_loss": 0.1479,
+        "val_macro_f1": 0.4,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1505,
+        "val_loss": 0.1069,
+        "val_macro_f1": 0.25,
+        "val_balanced_acc": 0.5
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.142,
+        "val_loss": 0.0898,
+        "val_macro_f1": 0.3778,
+        "val_balanced_acc": 0.5625
+      }
+    ]
+  }
+]

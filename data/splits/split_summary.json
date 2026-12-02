@@ -1,0 +1,117 @@
+{
+  "breast_cytology": {
+    "organ": "breast",
+    "modality": "cytology",
+    "total_images": 73,
+    "split_counts": {
+      "train": 45,
+      "val": 14,
+      "internal_test": 14
+    },
+    "class_by_split": {
+      "benign": {
+        "internal_test": 11,
+        "train": 35,
+        "val": 11
+      },
+      "malignant": {
+        "internal_test": 3,
+        "train": 10,
+        "val": 3
+      }
+    },
+    "external_dataset": null,
+    "leakage_check": {
+      "leakage_free": true,
+      "split_group_counts": {
+        "internal_test": 14,
+        "train": 45,
+        "val": 14
+      }
+    },
+    "leakage_risk_counts": {
+      "high": 73
+    },
+    "split_file": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\data\\splits\\breast_cytology_splits.csv"
+  },
+  "cervix_cytology": {
+    "organ": "cervix",
+    "modality": "cytology",
+    "total_images": 299,
+    "split_counts": {
+      "train": 180,
+      "internal_test": 60,
+      "val": 59
+    },
+    "class_by_split": {
+      "atypical": {
+        "internal_test": 12,
+        "train": 36,
+        "val": 12
+      },
+      "benign": {
+        "internal_test": 12,
+        "train": 36,
+        "val": 12
+      },
+      "normal": {
+        "internal_test": 24,
+        "train": 72,
+        "val": 24
+      },
+      "suspicious": {
+        "internal_test": 12,
+        "train": 36,
+        "val": 11
+      }
+    },
+    "external_dataset": null,
+    "leakage_check": {
+      "leakage_free": true,
+      "split_group_counts": {
+        "internal_test": 60,
+        "train": 180,
+        "val": 59
+      }
+    },
+    "leakage_risk_counts": {
+      "high": 299
+    },
+    "split_file": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\data\\splits\\cervix_cytology_splits.csv"
+  },
+  "lung_histopathology": {
+    "organ": "lung",
+    "modality": "histopathology",
+    "total_images": 120,
+    "split_counts": {
+      "train": 72,
+      "internal_test": 24,
+      "val": 24
+    },
+    "class_by_split": {
+      "malignant": {
+        "internal_test": 16,
+        "train": 48,
+        "val": 16
+      },
+      "normal": {
+        "internal_test": 8,
+        "train": 24,
+        "val": 8
+      }
+    },
+    "external_dataset": null,
+    "leakage_check": {
+      "leakage_free": true,
+      "split_group_counts": {
+        "internal_test": 24,
+        "train": 72,
+        "val": 24
+      }
+    },
+    "leakage_risk_counts": {
+      "high": 120
+    },
+    "split_file": "D:\\python\\New folder (6)\\PathoAI-Cancer-Detection\\data\\splits\\lung_histopathology_splits.csv"
+  }
+}
